@@ -1,0 +1,5 @@
+# Môi trường ảo của Python (Rất quan trọng!)
+venv/
+env/
+.idea/
+
